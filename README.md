@@ -21,9 +21,9 @@ I care about the bigger picture, not only finding bugs: I work closely with deve
 
 ## 💼 Background
 
-- **Technogenics.io** — SQA Engineer: functional, regression and release testing across 20+ release cycles, contributing to a **30% drop in post-release defects**
+- **Ccript** — SQA Engineer *(current)*: manual QA
+- **Technogenics.io** — SQA Engineer: full-cycle QA and E2E automation for products including **StrikeReady**, an AI-powered cybersecurity command center; regression and release testing across 20+ release cycles, contributing to a **30% drop in post-release defects**
 - **QLU.ai** — SQA Engineer: built a **Playwright + POM** automation framework, wrote **1,300+** test cases, tracked **800+ defects**, and found a bottleneck with JMeter whose fix took API response time **from minutes to under 5 seconds**
-- **StrikeReady** — full-cycle QA and E2E automation for an AI-powered cybersecurity command center
 
 ## 🧰 Toolbox
 
